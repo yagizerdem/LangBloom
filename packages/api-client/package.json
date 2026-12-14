@@ -1,0 +1,20 @@
+{
+  "name": "@langbloom/api-client",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3"
+  },
+  "dependencies": {
+    "@langbloom/contracts": "workspace:*",
+    "axios": "^1.22.0"
+  }
+}
