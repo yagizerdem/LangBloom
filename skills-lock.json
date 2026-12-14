@@ -1,5 +1,19 @@
 {
   "skills": {
+    "duix-avatar-conversation": {
+      "commit": "5bc8b95453651992ce986b86c3a026ecd05d43ab",
+      "computedHash": "07e3a4ae295f887f8393b8a280e1abaf8e43693dc908347ba2db57f9fe116c8c",
+      "skillPath": "duix-avatar-conversation/SKILL.md",
+      "source": "duixcom/duix-skills",
+      "sourceType": "github"
+    },
+    "duix-avatar-video-generation": {
+      "commit": "5bc8b95453651992ce986b86c3a026ecd05d43ab",
+      "computedHash": "e987915e1c67bee4d8ad1d206b8c566c697d4a7e7fdb75df2646bb7ff4f81e0b",
+      "skillPath": "duix-avatar-video-generation/SKILL.md",
+      "source": "duixcom/duix-skills",
+      "sourceType": "github"
+    },
     "find-skills": {
       "commit": "5a6667828c196eb777dd1dc55189464b6f08a333",
       "computedHash": "7bc223e2aafbdbf6e50ea243ba6ef67fe432bb069ab439fea0390795dac0bf7f",
