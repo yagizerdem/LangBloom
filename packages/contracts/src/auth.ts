@@ -19,3 +19,9 @@ export function createLoginSchema() {
 
 export type SignupRequest = z.infer<ReturnType<typeof createSignUpSchema>>;
 export type LoginRequest = z.infer<ReturnType<typeof createLoginSchema>>;
+
+export type SignUpResponse = {
+  id: string;
+  email: string;
+  userName: string;
+};

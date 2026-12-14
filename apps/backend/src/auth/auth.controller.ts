@@ -1,17 +1,27 @@
 import { Controller, Post, Body } from '@nestjs/common';
-import { createSignUpSchema, type SignupRequest } from '@langbloom/contracts';
-import { AppError } from '../errors/app-error.ts';
-import { db } from '../db.ts';
+import {
+  ApiResponse,
+  createSignUpSchema,
+  type SignUpResponse,
+  type SignupRequest,
+} from '@langbloom/contracts';
+import { AuthService } from './auth.service.ts';
 
 @Controller('auth')
 export class AuthController {
-  @Post('signup')
-  signup(@Body({ schema: createSignUpSchema() }) body: SignupRequest) {
-    console.log(body);
+  constructor(private readonly authService: AuthService) {}
 
-    return {
-      message: 'Signup successful',
-      data: body,
-    };
+  @Post('signup')
+  async signup(@Body({ schema: createSignUpSchema() }) body: SignupRequest) {
+    const newUser = await this.authService.signUpUser(body);
+
+    return ApiResponse.created<SignUpResponse>(
+      {
+        email: newUser.email,
+        id: newUser.id,
+        userName: newUser.userName,
+      },
+      'User successfully signed up',
+    );
   }
 }
