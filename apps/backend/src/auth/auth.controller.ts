@@ -1,4 +1,16 @@
-import { Controller } from '@nestjs/common';
+import { Controller, Post, Body } from '@nestjs/common';
+import { createSignUpSchema, type SignupRequest } from '@langbloom/contracts';
+import { AppError } from '../errors/app-error.ts';
 
 @Controller('auth')
-export class AuthController {}
+export class AuthController {
+  @Post('signup')
+  signup(@Body({ schema: createSignUpSchema() }) body: SignupRequest) {
+    console.log(body);
+
+    return {
+      message: 'Signup successful',
+      data: body,
+    };
+  }
+}

@@ -1,0 +1,21 @@
+@baseUrl = http://localhost:3000
+
+### Signup
+POST {{baseUrl}}/auth/signup
+Content-Type: application/json
+
+{
+  "email": "test@langbloom.dev",
+  "password": "password123",
+  "userName": "testuser"
+}
+
+### Signup - invalid body (expects 400)
+POST {{baseUrl}}/auth/signup
+Content-Type: application/json
+
+{
+  "email": "not-an-email",
+  "password": "123",
+  "userName": "ab"
+}
