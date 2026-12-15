@@ -1,0 +1,20 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'expo.modules.duixavatar'
+version = '0.1.0'
+
+android {
+  namespace "expo.modules.duixavatar"
+  defaultConfig {
+    versionCode 1
+    versionName "0.1.0"
+  }
+}
+
+dependencies {
+  // Included by the config plugin (plugin/with-duix-sdk.js); sources come from scripts/fetch-duix-sdk.mjs.
+  implementation project(':duix-sdk')
+}

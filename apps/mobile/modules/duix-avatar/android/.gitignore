@@ -1,0 +1,5 @@
+# Fetched by scripts/fetch-duix-sdk.mjs (~280 MB of prebuilt native libraries)
+/duix-sdk/
+
+# Gradle build output
+/build/
